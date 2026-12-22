@@ -154,3 +154,4 @@ Watermark | 水印
 
 ## 深入参考
 - **全局配置** → `references/global-option.md`（调整组件默认行为：弹窗大小、Table 列宽、Toast 时长等）
+- **样式与工具类** → `references/css-cheatsheet.md`（Bootstrap 5.3 工具类、断点、间距、Flex、颜色主题、`--bb-*` / `--bs-*` 变量覆盖、组件参数与 class 映射）
